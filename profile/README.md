@@ -17,6 +17,10 @@ This GitHub organization is the open evidence and source layer for those resourc
 - [Executive AI Research](https://openfutureforum.github.io/executive-ai-research/) — a public reading layer for OFF benchmark reports, market maps, datasets and selected industry research. Original OFF reports remain canonical at [openfutureforum.com/research](https://openfutureforum.com/research/). [Source repository](https://github.com/OpenFutureForum/executive-ai-research).
 - [Executive Intelligence Index](https://github.com/OpenFutureForum/executive-intelligence-index) — a cited executive-intelligence research framework. The repository is the current public project location; staging work is not presented as published evidence.
 
+## For executive speakers
+
+CEOs, founders and senior executives with a keynote can [apply for a private review through Executive Keynotes](https://executivekeynotespeakers.com/for-speakers/apply/). The application asks for a live recording and feedback from an organizer or another example of how the talk was received. Executive Keynotes is a project Murray Newlands is building.
+
 ## Publishing approach
 
 - **Readable:** substantive projects provide a human-facing public site when the material is ready for publication.
