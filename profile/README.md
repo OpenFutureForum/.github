@@ -1,6 +1,6 @@
 # Open Future Forum
 
-Open Future Forum is a global executive community and publisher of open research, datasets, market maps and practical resources for executive leaders.
+Open Future Forum is a global executive community and publisher of open research, datasets, market maps and practical resources for executive leaders. It convenes executives through private gatherings, open events, peer groups and executive boards, and offers individual and group executive coaching.
 
 This GitHub organization is the open evidence and source layer for those resources. Public reading experiences, canonical publications and source repositories are linked separately so their roles remain clear.
 
